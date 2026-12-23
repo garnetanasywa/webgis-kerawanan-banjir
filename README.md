@@ -2,7 +2,7 @@
 
 Website: https://webgis-kerawanan-banjir.vercel.app/
 
-Proyek Sistem Informasi Perencanaan Lanjutan, Kelompok 3, Institut Teknologi Sepuluh Nopember. Website menampilkan hasil CNN Mojokerto, tujuh faktor pengkondisi, evaluasi model, dan pengujian raster unggahan.
+Final Assignment Sistem Informasi Perencanaan Lanjutan, Kelompok 3, Institut Teknologi Sepuluh Nopember. Website menampilkan hasil CNN Mojokerto, tujuh faktor pengkondisi, evaluasi model, dan pengujian raster unggahan.
 
 ## Menggunakan arsip GitHub
 
