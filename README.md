@@ -39,13 +39,6 @@ Buka http://127.0.0.1:8780/ atau http://127.0.0.1:8780/#peta. Jangan membuka `in
 
 Website online menjalankan prediksi melalui Web Worker dan TensorFlow.js WASM. Unggahan dan hasil pengujian browser bersifat sementara dalam sesi pengunjung; hasil Mojokerto tetap menjadi tampilan bawaan. Untuk wilayah lain unggah DEM, NDVI, curah hujan, tutupan lahan, dan jenis tanah. Raster label biner bersifat opsional untuk evaluasi hasil unggahan.
 
-## Membangun ulang website
-
-```sh
-python flood_webgis/scripts/build_live.py
-```
-
-Hasil ada di `flood_webgis/dist/`. Template `outputs/webgis-layout.html` harus tetap berada pada posisi yang disediakan. Untuk Vercel pilih framework Other, Root Directory `flood_webgis/dist`, dan kosongkan Build Command. `vercel.json` beserta `api/search.js` sudah disertakan. Situs yang sedang online tidak diubah pengaturan hostingnya oleh paket ini.
 
 ## Model penelitian
 
@@ -72,7 +65,3 @@ Untuk API Python lokal, pasang `flood_webgis/backend/requirements.txt`, kemudian
 ```sh
 python -m uvicorn server:app --app-dir flood_webgis/backend --host 127.0.0.1 --port 8780
 ```
-
-## Akses dan atribusi
-
-Repository tetap privat sampai pemilik memberi instruksi untuk mengubahnya. Berbagi link repository privat memerlukan akses kolaborator. Kredensial, `.env`, lingkungan Python, serta hasil unggahan pengguna tidak termasuk paket final. Lisensi dari arsip asli dipertahankan di `research-original/LICENSE`; lisensi tersebut tidak otomatis memberi izin atas dataset dan foto tim. Atribusi basemap serta paket pihak ketiga tetap dipertahankan.
